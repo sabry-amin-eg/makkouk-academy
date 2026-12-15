@@ -1,0 +1,43 @@
+{
+ "seed_id": "NAIROUR-T23-SEED",
+ "revision": 1,
+ "audience": "AUTHORS ONLY — never rendered to the learner",
+ "intentional_differences": [
+  {
+   "id": "V1-COUNT",
+   "stage": "الجرد",
+   "where": "PRD-004 مكرونة 400 جم",
+   "system_qty": 800,
+   "physical_qty": 792,
+   "variance_qty": -8,
+   "unit_cost": 12.0,
+   "variance_value": -96.0,
+   "expected_action": "تسوية جرد بالنقص 8 وحدات بقيمة 96 جنيهًا، ثم إعادة العدّ كدليل."
+  },
+  {
+   "id": "V2-BANK",
+   "stage": "البنك والتسويات",
+   "where": "الحساب BNK-001",
+   "ledger_balance": 210000.0,
+   "bank_statement_balance": 211250.0,
+   "difference": 1250.0,
+   "reason": "مصروف بنكي 1,250 جنيهًا لم يُسجَّل في الدفاتر.",
+   "expected_action": "قيد مصروف بنكي 1,250 ثم تسوية الرصيدين حتى يتساويا."
+  },
+  {
+   "id": "V3-MATCH",
+   "stage": "المطابقة الثلاثية",
+   "where": "SUP-002 مصنع النور للزيوت — زيت عباد الشمس PRD-002",
+   "po_qty": 600,
+   "po_price": 45.0,
+   "grn_qty": 600,
+   "invoice_qty": 620,
+   "invoice_price": 45.0,
+   "mismatch_qty": 20,
+   "mismatch_value": 900.0,
+   "reason": "الفاتورة تفوق المستلم بـ20 زجاجة (900 جنيهًا).",
+   "expected_action": "لا تُدفع الفاتورة كاملة: تسجيل 600 مطابقة، ورفض أو تسوية 20 بمرتجع أو إشعار دائن."
+  }
+ ],
+ "answer_key_policy": "هذه الفروق الثلاثة مقصودة. أي فرق آخر يظهر في تمارين المتعلم يُعامَل كخطأ في بيانات التمرين، لا كجزء من التصميم."
+}
