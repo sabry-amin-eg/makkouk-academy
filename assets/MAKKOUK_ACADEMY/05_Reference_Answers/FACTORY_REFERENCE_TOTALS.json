@@ -1,0 +1,31 @@
+{
+  "products_count": 24,
+  "suppliers_count": 6,
+  "movements_count": 240,
+  "purchase_orders_count": 48,
+  "purchase_lines_count": 90,
+  "sales_orders_count": 44,
+  "quality_count": 40,
+  "inventory_total_egp": 1000334,
+  "critical_skus": 5,
+  "purchase_lines_total_egp": 1994578.93,
+  "sales_lines_total_egp": 871483.12,
+  "out_qty": 2337,
+  "in_qty": 1724,
+  "category_stock_values": {
+    "تعبئة وتغليف": 311966,
+    "خامات": 231518,
+    "قطع غيار": 247013,
+    "منتج تام": 209837
+  },
+  "supplier_purchase_totals": {
+    "SUP01": 490785.1,
+    "SUP02": 280760.6,
+    "SUP03": 232294.19,
+    "SUP04": 137901.66,
+    "SUP05": 499922.46,
+    "SUP06": 352914.92
+  },
+  "capstone_total_egp": 99524,
+  "stock_reconciliation_passed": true
+}

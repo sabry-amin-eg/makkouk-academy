@@ -1,0 +1,16 @@
+{
+  "synthetic_data": true,
+  "seed": 20261120,
+  "products": 100,
+  "movements": 500,
+  "suppliers": 5,
+  "production_orders": 30,
+  "purchase_orders": 25,
+  "sales_orders": 30,
+  "opening_total": 13896,
+  "received_total": 1395,
+  "issued_total": 3091,
+  "closing_total": 12200,
+  "negative_sku_count": 0,
+  "note": "محاكاة تدريبية بالكامل وليست بيانات مصنع حقيقي"
+}

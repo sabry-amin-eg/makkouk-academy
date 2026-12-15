@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10283b"><meta name="description" content="أكاديمية عربية ذات مسارين للتوظيف والعمق الهندسي، بمحتوى تدريبي متفاوت الاكتمال.">
+  <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="أكاديمية مكوك">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/icon-192.png"><link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css"><title>أكاديمية مكوك المهنية</title>
+</head>
+<body>
+  <a class="skip" href="#main">تجاوز إلى المحتوى</a>
+  <header class="topbar">
+    <div class="brand"><span class="brandmark" aria-hidden="true">م</span><span><strong>أكاديمية مكوك</strong><small>عمليات · أنظمة · هندسة القرار</small></span></div>
+    <div class="top-actions"><span id="netBadge" class="subtle small"></span><button class="iconbtn" id="themeButton" aria-label="تغيير المظهر" title="الوضع الفاتح والداكن">☾</button><button class="iconbtn" id="menuButton" aria-label="فتح القائمة" aria-controls="sidebar" aria-expanded="false">☰</button></div>
+  </header>
+  <div class="shell">
+    <nav class="sidebar" id="sidebar" aria-label="أقسام الأكاديمية">
+      <p class="nav-label">التعلم</p>
+      <a href="#/start" data-nav="start">① <span>المسار الأول</span></a>
+      <a href="#/home" data-nav="home">⌂ <span>الرئيسية</span></a>
+      <a href="#/today" data-nav="today">◷ <span>خطتي اليوم</span></a>
+      <a href="#/tracks" data-nav="tracks">❖ <span>المسارات</span></a>
+      <a href="#/roadmap" data-nav="roadmap">▦ <span>خطة 90 يومًا</span></a>
+      <a href="#/core" data-nav="core">★ <span>الدروس الأساسية</span></a>
+      <a href="#/courses" data-nav="courses">▤ <span>المستويات والدروس</span></a>
+      <a href="#/engineering" data-nav="engineering">⚙ <span>الهندسة وذكاء القرار</span></a>
+      <a href="#/practice" data-nav="practice">◇ <span>مختبر المصنع</span></a>
+      <a href="#/english" data-nav="english">Aa <span>الإنجليزية المهنية</span></a>
+      <p class="nav-label">مسيرتك</p>
+      <a href="#/assessments" data-nav="assessments">✓ <span>الاختبارات والمراجعة</span></a>
+      <a href="#/career" data-nav="career">▣ <span>التوظيف والجاهزية</span></a>
+      <a href="#/library" data-nav="library">⌕ <span>مكتبة الملفات</span></a>
+      <a href="#/quality" data-nav="quality">ⓘ <span>المصادر والاكتمال</span></a>
+      <a href="#/settings" data-nav="settings">⚙ <span>النسخ الاحتياطي والإعدادات</span></a>
+      <div class="side-footer">المحتوى مكتمل جزئيًا. لن يُسجل الإتقان تلقائيًا بمجرد المشاهدة.</div>
+    </nav>
+    <main id="main" tabindex="-1"><div class="loading"><h2>تحميل الأكاديمية...</h2><p>يجري قراءة الدروس وملفات التدريب.</p></div></main>
+  </div>
+  <nav class="bottom-nav" aria-label="التنقل السريع على الهاتف"><a href="#/home">⌂ <span>الرئيسية</span></a><a href="#/today">◷ <span>اليوم</span></a><a href="#/courses">▤ <span>الدروس</span></a><a href="#/tracks">❖ <span>المسارات</span></a><a href="#/settings">⚙ <span>الإعدادات</span></a></nav>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script>
+(function(){
+  window.__MAKKOUK_BOOTED=false;
+  if('serviceWorker' in navigator && (location.protocol==='https:'||location.hostname==='localhost'||location.hostname==='127.0.0.1')){
+    navigator.serviceWorker.register('./service-worker.js').catch(function(){});
+    var reloaded=false;
+    navigator.serviceWorker.addEventListener('controllerchange',function(){
+      if(reloaded||window.__MAKKOUK_BOOTED)return; reloaded=true; location.reload();
+    });
+  }
+  window.addEventListener('load',function(){
+    setTimeout(function(){
+      var main=document.getElementById('main');
+      if(!window.__MAKKOUK_BOOTED && main && main.querySelector('.loading')){
+        main.innerHTML='<div class="loading"><h2>تعذّر تشغيل التطبيق</h2><p>ربما حُفظت نسخة قديمة على جهازك. اضغط الزر لإعادة التحميل والتحديث.</p><p><button class="btn" style="display:inline-block;background:#126d74;color:#fff;border:0;padding:10px 16px;border-radius:10px;font-weight:650;min-height:42px" onclick="location.reload()">إعادة التحميل والتحديث</button></p></div>';
+      }
+    },8000);
+  });
+})();
+</script>
+  <script src="data.js?v=2.46.680"></script><script src="tracks.js?v=2.46.680"></script><script src="app.js?v=2.46.680"></script>
+</body>
+</html>

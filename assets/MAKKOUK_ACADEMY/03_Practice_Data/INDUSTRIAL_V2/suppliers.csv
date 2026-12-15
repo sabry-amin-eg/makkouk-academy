@@ -1,0 +1,6 @@
+﻿supplier_id,supplier_name,lead_days,reliability_pct
+SUP01,مورد تدريب 1,9,94
+SUP02,مورد تدريب 2,12,91
+SUP03,مورد تدريب 3,7,96
+SUP04,مورد تدريب 4,5,96
+SUP05,مورد تدريب 5,5,91

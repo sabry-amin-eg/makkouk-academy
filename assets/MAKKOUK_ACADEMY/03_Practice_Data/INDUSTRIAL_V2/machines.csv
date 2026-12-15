@@ -1,0 +1,7 @@
+﻿machine_id,name_ar,hourly_capacity_units,hours_available
+MAC01,ماكينة 1,8,8
+MAC02,ماكينة 2,12,8
+MAC03,ماكينة 3,20,8
+MAC04,ماكينة 4,8,8
+MAC05,ماكينة 5,20,8
+MAC06,ماكينة 6,8,8

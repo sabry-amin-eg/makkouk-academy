@@ -1,0 +1,3 @@
+Test_ID,Scenario_AR,Expected_Outcome_AR,Observed_Outcome_AR,Pass_Fail,Evidence,Tester,Date
+UAT001,إنشاء طلب شراء,يظهر طلب برقم فريد,,,,,
+UAT002,استلام أمر شراء,تتغير حالة الاستلام بصورة صحيحة,,,,,
