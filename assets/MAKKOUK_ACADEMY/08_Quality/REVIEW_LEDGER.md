@@ -1,6 +1,6 @@
 # سجل مراجعة الدروس
 
-آخر بناء منشور: 2.46.713 (2026-12-16) على GitHub Pages — اتأكد من الموقع نفسه. العنوان القديم makkouk-academy.surge.sh لسه بيرجّع 2.46.679 (464 درسًا) وكيبقى احتياطيًا. **أحدث بناء مبني: 2.46.713 (2026-12-16)**، وسم المراجعة وحكم المراجعة اتطابقوا مع السجل. آخر تحديث للسجل: 2026-12-16.
+آخر بناء منشور: 2.46.714 (2026-12-16) على GitHub Pages — اتأكد من الموقع نفسه. العنوان القديم makkouk-academy.surge.sh لسه بيرجّع 2.46.679 (464 درسًا) وكيبقى احتياطيًا. **أحدث بناء مبني: 2.46.714 (2026-12-16)**، روابط 7 فيديوهات اتحدثت. آخر تحديث للسجل: 2026-12-16.
 
 > كل ذكر لدومين مرقّم في هذا السجل (بصيغة makkouk-academy-v ثم رقم) هو أثر تاريخي لدومين توقف ولم يعد يعمل، وليس رابطًا حيًّا. العنوان الدائم الوحيد هو https://makkouk-academy.surge.sh.
 
@@ -1776,3 +1776,31 @@ D224 (تقدير الساعات بافتراضات صريحة وهامش أما�
 **الإصلاح:** الحكم `pending` اتشال من الـ44 نص درس (ومن الحمولات اللي بتعيد الدمج)، فالصفحة بقت تعرض «مراجعة مسجلة — بلا حكم مكتوب». **مفيش حكم جديد اتكتب** — مفيش `pass` ولا `fail` مخترع؛ اللي اتشال ادعاء قديم بأن المراجعة لسه ما حصلتش. الدروس التلاتة اللي عندها حكم حقيقي من Main (D537، D538، D539 — `pass_with_notes`) سايبة حكمها ونص ملاحظاته.
 
 **ما لم يتغيّر:** ولا نص درس، ولا خيار في اختبار، ولا إجابة صحيحة، ولا عدد دروس.
+
+## 2.46.714 — تحديث روابط فيديوهات (ملف 16 ديسمبر)
+
+**الملف:** `makkouk-videos-links-final-9b832e23.txt` — 16 درسًا، `id<TAB>url`. الفحص قبل التعديل: كل رابط جديد اتفتح فعلًا، مش بس اتكتب. الفحص بـYouTube oEmbed (بيرجّع العنوان والقناة أو 404/401) + صفحة الـembed للتلاتة اللي فشلوا.
+
+**اللي اتغيّر (7 دروس، كل واحد لوحده — مفيش استبدال عام):**
+- **D73**: القديم `https://www.youtube.com/watch?v=Wci-fosiwhA` (الدالة SUMIFS لحساب المجموع وفقاً لعدة شروط - مايك) ← الجديد `https://www.youtube.com/watch?v=Pw54WUA609w` — «Excel Basics 19: SUMIFS, COUNTIFS, AVERAGEIFS, functions calculations with 1 or more Criteria» — excelisfun
+- **D82**: القديم `https://www.youtube.com/watch?v=U5TXpa0o29g` (تحليل البيانات | Power BI | شرح دالة SUM في DAX خط) ← الجديد `https://www.youtube.com/watch?v=NEpZFH3k0QE` — «Calculated Measure vs Calculated Column in Power BI | What's The Difference?» — Pragmatic Works
+- **D123**: القديم `https://www.youtube.com/watch?v=UZjhZWkoSvg` (scipy numpy matplotlib and pandas الدرس الاول: تحم) ← الجديد `https://www.youtube.com/watch?v=9JUAPgtkKpI` — «NumPy Crash Course - Complete Tutorial» — Patrick Loeber
+- **D127**: القديم `https://www.youtube.com/watch?v=W-KkSetqy2o` (Mathematical Modeling Of Mechanical Systems (Lectu) ← الجديد `https://www.youtube.com/watch?v=7OFvsicW_hI` — «Operations Research: Formulating Mathematical Models (A First Example)» — Prof. Dr. Kimms
+- **D128**: القديم `https://www.youtube.com/watch?v=BKQQ1OYsKJ4` (شرح طريقة السيمبلكس بالتفصيل simplex method) ← الجديد `https://www.youtube.com/watch?v=X9NVg2Ljm1w` — «Simplex Method in Operational Research | Solving Linear Programming Problems Step by Step | Beginners» — SITE Estudio
+- **D136**: القديم `https://www.youtube.com/watch?v=i6JDdJcY390` (محاضره 8 - كورس التحليل المالي بالاكسل - المعادلات) ← الجديد `https://www.youtube.com/watch?v=TTUWCV0ZjCE` — «Build a 3-Statement Financial Model in Excel | Step-by-Step Beginner Tutorial» — Amaka Ifebunandu (dexcelcoach)
+- **D139**: القديم `https://www.youtube.com/watch?v=5uKUqrO1frs` (Expected Monetary Value (EMV) and Decision Trees ت) ← الجديد `https://www.youtube.com/watch?v=cbCsCQ4l4Zs` — «Decision Tree Analysis - Intro and Example with Expected Monetary Value» — Vincent Stevenson
+
+**اللي اتغيّر في بيانات كل درس من السبعة:** `url`، و`video.direct_url`، و`video.source_evidence` (بقى تحقق oEmbed بالعنوان والقناة بتاريخ 16 ديسمبر)، و`video.verification`، و`video.title`، و`video.creator`، و`video.language` (إنجليزي — الفيديوهات الجديدة إنجليزية)، و`video.duration` و`video.arabic_subtitles` اتشالوا لأن المدة والترجمة مش متحققين، فالكارت بيقول «المدة غير مؤكدة» بدل رقم مش بتاع الفيديو ده.
+
+**الروابط القديمة سايبة أثرها:** كلها مكتوبة فوق في نفس السطر مع عنوان الفيديو القديم. ومفيش رابط قديم اتشال من درس تاني.
+
+**تلات روابط مش بتفتح — الدروس دي ما اتغيّرتش زي ما هي:**
+- **D20** → `bwkNceoybvA`: oEmbed بيرجّع 404، وصفحة الـembed بترجّع ERROR. (ولاحظ: رابطه القديم `KcVKEqddaMA` مشترك مع D55 — ما اتلمسش.)
+- **D67** → `bmVYRuMI3n4`: oEmbed 404، والـembed ERROR.
+- **D144** → `_6Y1z5Lw7u0`: oEmbed بيرجّع 401 (فيديو خاص)، والـembed ERROR.
+
+**ستة دروس محتاجة قرار (ما اتغيّرتش):**
+- **D466، D468، D469، D470، D507** — دروس `exercise_only` بلا فيديو أصلًا (كارت «مصدر مقروء (لا يوجد فيديو)»). إضافة فيديو ليها مش تبديل رابط: بتغيّر نوع الدرس وكارت المصدر ونص المقطع.
+- **D323** — رابطه الحالي مصدر مقروء على emshandbook.com (كارت «مصدر تعليمي»)، والجديد فيديو يوتيوب، فده كمان تغيير نوع كارت مش تبديل رابط.
+
+**ملاحظة مشاركة:** الرابط القديم لـD73 (`Wci-fosiwhA`) مشترك مع **D10**. اتغيّر لـD73 بس، وD10 سايب على القديم زي ما طلبت.
