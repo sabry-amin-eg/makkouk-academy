@@ -41,6 +41,31 @@ def load_lessons():
     return out
 
 
+def gate37_copies_agree():
+    """الست نسخ من نفس المستند: لو الشرح بيقول «على الورق/بنفسك/مكتوب» وفي حقل تاني لسه «لقطة» — التعديل ناقص."""
+    manual = re.compile(r'(على الورق|بنفسك|مكتوب|مكتوبة|مكتوبًا)')
+    findings, measure = [], []
+    for code, o in sorted(load_lessons().items()):
+        sec6 = ' '.join(str(x.get('b')) for x in (o.get('sections') or [])
+                        if str(x.get('t', '')).startswith('6'))
+        practice = str(o.get('practice') or '')
+        m6 = re.search(r'== 6\)[^=]*==\n(.+)$', practice, re.S)
+        practice6 = m6.group(1) if m6 else ''
+        body_manual = bool(manual.search(sec6) or manual.search(practice6))
+        others = {
+            'التسليم': str(o.get('deliverable') or ''),
+            'معيار النجاح': str(o.get('pass_rule') or ''),
+            'معيار التصحيح': ' '.join(str(q.get('reference') or '') for q in (o.get('questions') or [])),
+            'بوابة التمرين': json.dumps(o.get('coverage') or {}, ensure_ascii=False),
+        }
+        for name, txt in others.items():
+            if 'لقطة' in txt:
+                measure.append(f'{code}: {name}')
+                if body_manual:
+                    findings.append(f'{code}: {name} still asks for a screenshot while the body says manual work')
+    return findings, measure
+
+
 def main():
     lessons = load_lessons()
     data = open(os.path.join(ROOT, 'data.js'), encoding='utf-8').read()
@@ -1007,6 +1032,10 @@ def main():
 
     gate('36 practice copy matches the lesson body', not _drift,
          f'{len(lessons)} lessons, {_mirrored} sections mirrored in practice, {len(_drift)} differ {_drift[:8]}')
+
+    f37, m37 = gate37_copies_agree()
+    gate('37 copies agree on manual evidence', not f37,
+         f'{len(f37)} fields still ask for a screenshot {f37[:6]}; measured {len(m37)} screenshot mentions for the deferred pass')
 
     blocking = [r for r in results if not r.get('measure')]
     ok = all(r['pass'] for r in blocking)
