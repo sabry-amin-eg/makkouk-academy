@@ -33,4 +33,4 @@ I'm not sure I understood. Could you explain it again, please?
 support وsolutions وsounding board.
 
 ## ملاحظة مراجعة
-هذه إجابات الأكاديمية على أسئلتها. لم تُراجَح بعد مراجعة نهائية.
+هذه إجابات الأكاديمية على أسئلتها. لم تُراجَع بعد مراجعة نهائية.
