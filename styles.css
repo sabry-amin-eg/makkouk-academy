@@ -209,3 +209,6 @@ details.vrow>summary{min-height:48px;font-weight:600}
   .cert .certmeta th{margin-left:4px}
   .cert .certmeta td{margin-left:12px}
 }
+
+.plan-rules{margin:0;padding-inline-start:22px;line-height:1.9}
+.plan-rules li{margin-bottom:10px}
