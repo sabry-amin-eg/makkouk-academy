@@ -24,3 +24,6 @@
 
 ## ملاحظة مراجعة
 هذه إجابات الأكاديمية على أسئلتها. لم تُراجَع بعد مراجعة نهائية.
+
+## مسار الواجهة
+لو خيارات الوحدات مش ظاهرة في Odoo 18، فعّل Units of Measure من Inventory > Configuration > Settings. من Inventory > Configuration > UoM Categories خلّي «كيس» الوحدة المرجعية، و«كرتونة» وحدة أكبر بمعامل 24 في نفس الفئة. في بطاقة المنتج اختار «كيس» كوحدة المخزون والبيع في General Information، و«كرتونة» في Purchase > Purchase Unit.
