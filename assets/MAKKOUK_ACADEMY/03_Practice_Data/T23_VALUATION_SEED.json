@@ -1,0 +1,15 @@
+{
+  "note": "بذرة تقييم المخزون لدرس D547: منتجان بنفس الاستلامين والتسليم، واحد على FIFO وواحد على المتوسط، عشان الفرق ٢٥٠ جنيه يبان على الشاشة. الأرقام من نص الدرس D547.",
+  "receipts": [
+    {"qty": 100, "unit_cost": 120.0, "value": 12000.0},
+    {"qty": 100, "unit_cost": 130.0, "value": 13000.0}
+  ],
+  "delivery": {"qty": 50},
+  "products": [
+    {"code": "PRD-001", "name": "أرز مصري 5 كجم", "category": "مواد غذائية — متتبعة", "cost_method": "fifo",
+     "delivery_unit_cost": 120.0, "delivery_value": 6000.0},
+    {"code": "PRD-001-COMP", "name": "أرز مصري 5 كجم (متوسط — مقارنة)", "category": "مواد غذائية — متوسط", "cost_method": "average",
+     "delivery_unit_cost": 125.0, "delivery_value": 6250.0}
+  ],
+  "difference": {"value": 250.0, "calculation": "(100*120 + 100*130)/200 = 125 ; 50*125 = 6250 ; 6250 - 6000 = 250"}
+}
