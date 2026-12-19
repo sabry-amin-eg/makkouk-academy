@@ -1,0 +1,24 @@
+{
+  "note": "بذرة شركاء T23 (D542): العملاء الخمسة والموردون الأربعة بشروط دفعهم وحدود ائتمانهم. مصدرها نص الدرس D542 §3 و§4 — أي رقم هنا لازم يطابق النص، ولو اختلف يتظبط النص مش السيرفر.",
+  "currency": "EGP",
+  "country": "EG",
+  "payment_terms": [
+    {"name": "Immediate Payment", "days": 0},
+    {"name": "30 Days", "days": 30},
+    {"name": "45 Days", "days": 45},
+    {"name": "60 Days", "days": 60}
+  ],
+  "customers": [
+    {"name": "سوبر ماركت النيل", "terms": "30 Days", "credit_limit": 150000.0},
+    {"name": "بقالة الأمانة", "terms": "Immediate Payment", "credit_limit": 0.0},
+    {"name": "هايبر المدينة", "terms": "45 Days", "credit_limit": 200000.0},
+    {"name": "مخبز الصفا", "terms": "60 Days", "credit_limit": 0.0},
+    {"name": "كافيتيريا الجامعة", "terms": "Immediate Payment", "credit_limit": 0.0}
+  ],
+  "vendors": [
+    {"name": "شركة الدلتا للأغذية", "terms": "30 Days"},
+    {"name": "مصنع النور للزيوت", "terms": "45 Days"},
+    {"name": "الشرق للمنظفات", "terms": "Immediate Payment"},
+    {"name": "مصنع التعبئة الحديث", "terms": "60 Days"}
+  ]
+}
