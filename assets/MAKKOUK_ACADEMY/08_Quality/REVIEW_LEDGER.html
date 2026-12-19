@@ -1,15 +1,13 @@
 <!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>سجل المراجعة — 2.46.758</title>
+<title>سجل المراجعة — 2.47.2</title>
 <style>body{font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif;margin:0;padding:16px;background:#f7f7f5;color:#1d1d1b}
 header{background:#0f4c4c;color:#fff;padding:12px 16px;border-radius:10px;margin-bottom:14px}
-header b{font-size:18px} pre{white-space:pre-wrap;word-wrap:break-word;background:#fff;padding:14px;border-radius:10px;font:15px/1.8 ui-monospace,Menlo,monospace}
-.oldaddr{background:#fff;padding:12px 14px;border-radius:10px;margin-bottom:12px;font-size:14px;line-height:1.8}</style>
-</head><body><header><b>سجل المراجعة — البناء 2.46.758</b><div style="font-size:14px;opacity:.9">آخر بناء: 2.46.758 — آخر نشر متأكد منه: 2.46.757 في 2026-12-18 22:42، كوميت النشر 89462c5، الرجوع bcf0596. السطر ده بيتولّد من حالة النشر على جهاز البناء مش مكتوب بإيد؛ مصدر التأكد: قراءة اللايف بعد النشر: الفوتر بيعرض 2.46.757، ودرس D545 بيعرض التلات فيديوهات ويفتح معاينة Drive، وD187 بيعرض سطر «لا يوجد فيديو» ومصادر OSHA/HSE.</div></header>
-<div class="oldaddr">العناوين القديمة: makkouk-academy.surge.sh و makkouk-academy-stage.surge.sh و makkouk-academy.pages.dev و makkouk-academy-stage.pages.dev اتسابت عن قصد ومش هتتقفل. السبب: شيل نطاق surge بيسيب الاسم حر لأي حد يحجزه، والاسم المحجوز أأمن من الاسم الحر. العنوان المعتمد الوحيد هو GitHub Pages.</div>
+header b{font-size:18px} pre{white-space:pre-wrap;word-wrap:break-word;background:#fff;padding:14px;border-radius:10px;font:15px/1.8 ui-monospace,Menlo,monospace}</style>
+</head><body><header><b>سجل المراجعة — البناء 2.47.2</b><div style="font-size:14px;opacity:.9">آخر بناء: 2.47.2 — آخر نشر متأكد منه: 2.47.0 في 2026-12-19، والرقم ده **مقروء من العنوان المنشور نفسه** (`data.js` بيرجّع 2.47.0، و`builtAt` 2026-12-19) قبل بناء 2.47.1. سطر الرجوع القديم اللي كان مكتوب هنا (2.46.757) بقى تاريخًا مش حالة حالية.</div></header>
 <pre># سجل مراجعة الدروس
 
-آخر بناء: 2.46.758 — آخر نشر متأكد منه: 2.46.757 في 2026-12-18 22:42، كوميت النشر 89462c5، الرجوع bcf0596. السطر ده بيتولّد من حالة النشر على جهاز البناء مش مكتوب بإيد؛ مصدر التأكد: قراءة اللايف بعد النشر: الفوتر بيعرض 2.46.757، ودرس D545 بيعرض التلات فيديوهات ويفتح معاينة Drive، وD187 بيعرض سطر «لا يوجد فيديو» ومصادر OSHA/HSE.
+آخر بناء: 2.47.2 — آخر نشر متأكد منه: 2.47.0 في 2026-12-19، والرقم ده **مقروء من العنوان المنشور نفسه** (`data.js` بيرجّع 2.47.0، و`builtAt` 2026-12-19) قبل بناء 2.47.1. سطر الرجوع القديم اللي كان مكتوب هنا (2.46.757) بقى تاريخًا مش حالة حالية.
 
 &gt; كل ذكر لدومين مرقّم في هذا السجل (بصيغة makkouk-academy-v ثم رقم) هو أثر تاريخي لدومين توقف ولم يعد يعمل، وليس رابطًا حيًّا. العنوان الدائم هو **عنوان GitHub Pages المنشور للتطبيق**. عنوان `makkouk-academy.surge.sh` بقى **احتياطيًا قديمًا** وبيرجّع نسخة أقدم — مش العنوان اللي الزائر يتوجّه ليه.
 
@@ -213,7 +211,7 @@ D01 D02 D03 D04 D05 D06 D07 D08 D09 D10 D11 D12 D13 D14 D15 D16 D17 D18 D20 D21 
 
 **الحالة الصادقة:** الموقع التجريبي حقيقي والتسميات مقروءة منه، لكن الدرس لم يُراجَع بعد، ولا فيديو عربي له، والنسخ الأخرى قد تختلف في مكان حقل. D474 ما زال على أودو ولم يُحوَّل بعد إلى هذا الموقع.
 
-**إصلاح داخل نفس المرحلة:** أول نشر لـ2.46.540 كان معطوبًا: أضفت `practice` إلى بطاقة D473 في data.js، فصار التطبيق يظن نص الدرس جاهزًا قبل تحميله من `lesson-text/D473.js` ويرمي `Cannot read properties of undefined (reading 'D473')` على شاشة عربية تقول «تعذّر تشغيل التطبيق». النص مكانه `lesson-text` فقط، وقد أُزيل من بطاقة data.js، ورُفع كاش الـservice worker إلى z624. أُعيد النشر وتم التحقق على 390px: الدرس يفتح ويحوي «Scan Barcode» و«Scan Mode» و«Purpose is required» و«not a valid EAN code» و«Valuation Rate required» و«Your trial ends in 14 days».
+**إصلاح داخل نفس المرحلة:** أول نشر لـ2.46.540 كان معطوبًا: أضفت `practice` إلى بطاقة D473 في data.js، فصار التطبيق يظن نص الدرس جاهزًا قبل تحميله من `lesson-text/D473.js` ويرمي `Cannot read properties of undefined (reading &#x27;D473&#x27;)` على شاشة عربية تقول «تعذّر تشغيل التطبيق». النص مكانه `lesson-text` فقط، وقد أُزيل من بطاقة data.js، ورُفع كاش الـservice worker إلى z624. أُعيد النشر وتم التحقق على 390px: الدرس يفتح ويحوي «Scan Barcode» و«Scan Mode» و«Purpose is required» و«not a valid EAN code» و«Valuation Rate required» و«Your trial ends in 14 days».
 
 ## المرحلة 2.46.541: D474 على نفس الموقع (لم تُراجَع بعد)
 
@@ -282,7 +280,7 @@ D01 D02 D03 D04 D05 D06 D07 D08 D09 D10 D11 D12 D13 D14 D15 D16 D17 D18 D20 D21 
 
 **2. سطر البطاقات في المقدمة.** من لا يضغط البطاقات كان يرى المقدمة والمحتويات والمخرج فقط، ولا شيء يقول له إن الخطوات داخلها. أُضيف إلى D473 وD474 وD475 سطر واحد في أول قسم: «الخطوات كلها داخل البطاقات أدناه: اضغط عنوان أي بطاقة لتفتحها، وأول بطاقة مفتوحة أصلًا.»
 
-**3. إصلاح شارة D475 (2.46.547).** الشارة تأخذ نصها الظاهر من `DEPTHS` وتلميحها من `DEPTHN`؛ أضفت الثانية ونسيت الأولى فظهرت شارة فارغة. أُضيف `skill:'درس مهارة'`، والشارة تظهر الآن بالنص.
+**3. إصلاح شارة D475 (2.46.547).** الشارة تأخذ نصها الظاهر من `DEPTHS` وتلميحها من `DEPTHN`؛ أضفت الثانية ونسيت الأولى فظهرت شارة فارغة. أُضيف `skill:&#x27;درس مهارة&#x27;`، والشارة تظهر الآن بالنص.
 
 **التحقق على المنشور (2.46.548، 390px، 2026-12-07، كاش ممسوح وservice worker ملغى):**
 - D473: سطر البطاقات ظاهر كنص مقروء، ولا وجود لـ`odoo.com` في DOM الصفحة، وأول بطاقة مفتوحة أصلًا.
@@ -378,12 +376,12 @@ D01 D02 D03 D04 D05 D06 D07 D08 D09 D10 D11 D12 D13 D14 D15 D16 D17 D18 D20 D21 
 سؤال الإدارة: هل المشغّلات «أزرار ميتة» لأنها تعرض 0:00؟ الفحص:
 - الملف يُخدم صحيحًا: 200، content-type audio/mpeg، 110,699 بايت مطابقة للملف المحلي، وبايتاته تبدأ ID3.
 - المتصفح يدعم audio/mpeg («probably»)، وعنصر صوت جديد بنفس المصدر حمّل المدة 9.16 وبدأ التشغيل (currentTime تحرّك إلى 1.44 ثانية وpaused=false).
-- سبب 0:00 كان preload="none": لا مدة قبل الضغط. غُيّر إلى preload="metadata" فتعرض المشغّلات 9.16 و8.36 وغيرها قبل الضغط.
+- سبب 0:00 كان preload=&quot;none&quot;: لا مدة قبل الضغط. غُيّر إلى preload=&quot;metadata&quot; فتعرض المشغّلات 9.16 و8.36 وغيرها قبل الضغط.
 
 ## تصحيح على سجل 2.46.556، والمرحلة 2.46.557 (لم تُراجَع بعد)
 
-- **2.46.556 نُشر بلا تغيير فعلي.** الاستبدال في app.js لم يُطبَّق (كان النص `preload="none"` بلا شرطة مائلة، وطلبُ الاستبدال كتبه بشرطة)، فمرّ ترقيم الإصدار والنشر والمصدر كما هو. السجل أعلاه يصف تغييرًا لم يكن في ذلك الإصدار.
-- **2.46.557 هو الإصدار الذي يحمل التغيير فعلًا.** تحقّق قبل النشر: `grep -c 'preload="metadata"'` على شجرة النشر = 1، وعلى الصفحة المنشورة ظهرت المدد 9.16 و8.36 و8.16 و6.20 و5.68 و10.08 قبل الضغط، وظهر المشغّل عند 0:03 / 0:09 بعد وضع المؤشر على 3.5 ثانية.
+- **2.46.556 نُشر بلا تغيير فعلي.** الاستبدال في app.js لم يُطبَّق (كان النص `preload=&quot;none&quot;` بلا شرطة مائلة، وطلبُ الاستبدال كتبه بشرطة)، فمرّ ترقيم الإصدار والنشر والمصدر كما هو. السجل أعلاه يصف تغييرًا لم يكن في ذلك الإصدار.
+- **2.46.557 هو الإصدار الذي يحمل التغيير فعلًا.** تحقّق قبل النشر: `grep -c &#x27;preload=&quot;metadata&quot;&#x27;` على شجرة النشر = 1، وعلى الصفحة المنشورة ظهرت المدد 9.16 و8.36 و8.16 و6.20 و5.68 و10.08 قبل الضغط، وظهر المشغّل عند 0:03 / 0:09 بعد وضع المؤشر على 3.5 ثانية.
 - أي إشارة إلى 2.46.556 في أي تقرير يجب أن تُقرأ على أنها «بلا تغيير». النسخة المجمّدة الصحيحة لهذا الدفعة هي makkouk-academy-v557.surge.sh.
 
 ## المرحلة 2.46.558: دفعة Muse على C3 (جزء أول) — لم تُراجَع بعد
@@ -414,7 +412,7 @@ D01 D02 D03 D04 D05 D06 D07 D08 D09 D10 D11 D12 D13 D14 D15 D16 D17 D18 D20 D21 
 |---|---|---|---|
 | 2.46.560 | C4 audio + D481 mock call | 15 clips (Q1–Q9, F1–F6) in assets/audio/c4/; D481 plays the question, he answers aloud, replays, then a closed reveal shows the model answer plus one line on what a weak answer sounds like | transcripts and durations verified per clip |
 | 2.46.561 | D482 six follow-ups | Unscripted follow-up questions with the same ask/replay/model/weak shape | rendered at 390px |
-| 2.46.562 | D483 telephone mechanics | Numbers, spelling, "could you repeat", holding the line, note-taking while listening | rendered at 390px |
+| 2.46.562 | D483 telephone mechanics | Numbers, spelling, &quot;could you repeat&quot;, holding the line, note-taking while listening | rendered at 390px |
 | 2.46.563 | D484 timed ten-minute run + nav chain | Ten-minute run under a timer; nav chain renumbered D478 → D480 → D479 → D481 → D482 → D483 → D484 → D472 → D120 | rendered nav hrefs on all six lessons |
 | 2.46.564 | D480 mixed line split | The last line mixing Arabic and English in one paragraph is now an Arabic line and a separate LTR English line | rendered at 390px: Arabic line, then «English: I left my last role recently…» as its own left-to-right paragraph |
 
@@ -426,9 +424,9 @@ Built as a separate track in ring C (مهارات مستقلة), phone-only, eve
 
 | Ver | Lessons | What changed |
 |---|---|---|
-| 2.46.565 | D485–D487 (phase 1) | Google Sheets on the phone with SUMIFS instead of pivot tables (Google's Android help says pivots need a computer); simplified accounting with the cash-flow gap; full landed cost to Cairo with seven cost lines and a source for every number |
+| 2.46.565 | D485–D487 (phase 1) | Google Sheets on the phone with SUMIFS instead of pivot tables (Google&#x27;s Android help says pivots need a computer); simplified accounting with the cash-flow gap; full landed cost to Cairo with seven cost lines and a source for every number |
 | 2.46.566 | fix | v565 shipped with a broken app.js (hub entry inserted inside the object brace) and showed «تعذّر تشغيل التطبيق»; fixed, and node --check app.js is now part of the publish routine |
-| 2.46.567 | D488, D489 (sectors and financing) | Four sectors with a sourced figure or «غير متحقق» for each; MSMEDA's own published terms (caps, term, grace, collateral, prohibited activities, documents, micro cap) linked to msmeda.org.eg |
+| 2.46.567 | D488, D489 (sectors and financing) | Four sectors with a sourced figure or «غير متحقق» for each; MSMEDA&#x27;s own published terms (caps, term, grace, collateral, prohibited activities, documents, micro cap) linked to msmeda.org.eg |
 | 2.46.568 | D490–D492 (phase 2) | Incoterms from ICC pages; HS code search and Nafeza/ACI steps from the platform guide; payment, dollar risk, Trade Map limits, and the paper shipment file |
 | 2.46.569 | D493–D498 (phases 3-4 and after) | Ten messages a day, thirty market conversations to pick a niche, negotiation English recorded by him, five suppliers and samples, a confirmed buyer order before any deposit, and the post-deal review with months 4-12 and years 2-3 |
 
@@ -492,7 +490,7 @@ Counters at 2.46.575: 423 lessons، smoke 16,620 pass / 0 fail، validator clean
 
 بلّغ Main أن Muse وجد في D482 ثلاثة مواضع تقول حالته كأنه استقل، وأن D481 يفتح بنموذج فرع الترك:
 
-- D482 بطاقة F3: عنوانها كان «تركت عملك في نوفمبر — هل كان قرارك؟» وسؤال المحاور "You said you left in November. Was that your decision?". صار العنوان «هل ما زلت في عملك؟ وما قرارك؟» والسؤال "Are you still with your current employer? And is leaving your decision?"، والنموذج يبدأ بفرع البقاء «نعم، ما زلت أعمل في …، وأبحث عن دور أوسع …، والقرار قراري» ثم فرع الترك لمن تركه.
+- D482 بطاقة F3: عنوانها كان «تركت عملك في نوفمبر — هل كان قرارك؟» وسؤال المحاور &quot;You said you left in November. Was that your decision?&quot;. صار العنوان «هل ما زلت في عملك؟ وما قرارك؟» والسؤال &quot;Are you still with your current employer? And is leaving your decision?&quot;، والنموذج يبدأ بفرع البقاء «نعم، ما زلت أعمل في …، وأبحث عن دور أوسع …، والقرار قراري» ثم فرع الترك لمن تركه.
 - D482 سؤال الاختبار الرابع كان يعدّ «استقلت في 28 نوفمبر» هو الصحيح ويعتبر «كنت ما زلت أعمل حتى الآن» خطأً. صار السؤال «هل ما زلت في عملك؟ وما الجواب الصحيح؟» والخيار الصحيح هو الصدق بحسب الحال.
 - D482 السؤال المفتوح الأول صار شرطيًا: «اكتب جوابك الصادق عن F3 بحسب فرعك…»، والمعيار يطابق حالته الحقيقية لا فرعًا واحدًا.
 - D481 السؤال 1 صار نموذجه لفرع البقاء: «أعمل الآن في إدارة المستودعات وأنظمة المخزون، وأبحث عن دور مشرف مستودعات»، ومعه صيغة بديلة لمن ترك عمله.
@@ -502,10 +500,10 @@ Counters at 2.46.575: 423 lessons، smoke 16,620 pass / 0 fail، validator clean
 
 ## 2.46.582 — مقطع F3 بصوت جديد، وتقصير سطر D481 Q5، وصفحة للسجل
 
-- استُبدل `assets/audio/c4/c4-follow-F3.mp3` بالمقطع الجديد الذي أرسله Main: 58,140 بايت، 3.56 ثانية، md5 `d6a3f892db494e48700bd94b406b034a`، ونصه "Are you still with your current employer? And is leaving your decision?" بنفس صوت بقية المجموعة. الملف القديم كان 47,378 بايت وmd5 `c8929bb1af64f3e13dcb07da1a661fea` ونصه يقول إنه ترك العمل في نوفمبر.
+- استُبدل `assets/audio/c4/c4-follow-F3.mp3` بالمقطع الجديد الذي أرسله Main: 58,140 بايت، 3.56 ثانية، md5 `d6a3f892db494e48700bd94b406b034a`، ونصه &quot;Are you still with your current employer? And is leaving your decision?&quot; بنفس صوت بقية المجموعة. الملف القديم كان 47,378 بايت وmd5 `c8929bb1af64f3e13dcb07da1a661fea` ونصه يقول إنه ترك العمل في نوفمبر.
 - الملف القديم أُزيل من الشجرة ومن كل تاريخ git: أُعيد كتابة التاريخ على كل المراجع بحذف المسار، ثم حُذفت المراجع الأصلية وأُفرغ سجل إعادة الارتداد و`git gc --prune=now`، فتأكد أن الكائن القديم `85f5ac831932b41abe6047818cafa3514aec6ddc` لم يبقَ في المستودع وأن أي مرجع لا يحتوي المسار. عدد الإيداعات 232 بعد إعادة الكتابة، والوسوم الثلاثة بقيت.
 - نص السؤال المطبوع في بطاقة F3 لم يتغير: «F3: هل ما زلت في عملك؟ وما قرارك؟» كما صار في 2.46.581.
-- D481 السؤال 5: قُصّ السطر المطبوع إلى ما يقوله المقطع فعلًا، "And why are you leaving your current role?"، وبقي نموذج فرع البقاء وحده لأنه هو الذي يجيب هذا السؤال؛ وحُذف نموذج فرع الترك من هذه البطاقة.
+- D481 السؤال 5: قُصّ السطر المطبوع إلى ما يقوله المقطع فعلًا، &quot;And why are you leaving your current role?&quot;، وبقي نموذج فرع البقاء وحده لأنه هو الذي يجيب هذا السؤال؛ وحُذف نموذج فرع الترك من هذه البطاقة.
 - صار السجل يُنشر أيضًا صفحةً مقروءة: `assets/MAKKOUK_ACADEMY/08_Quality/REVIEW_LEDGER.html` تُبنى في كل إصدار من الملف نفسه وتذكر رقم البناء في أعلاها، حتى يُقرأ برابط ثابت بدل ملف markdown قد يُخدَم من نسخة قديمة.
 
 ## 2.46.583 — مدة F3 المطبوعة، وفرعا Q5، وسد ثغرة 2.46.578
@@ -553,7 +551,7 @@ Counters at 2.46.575: 423 lessons، smoke 16,620 pass / 0 fail، validator clean
 
 **ما وجدته وصُحّح:**
 1. **D493**: كانت الجملة «المئة رسالة العامة تُقرأ كإعلان ويُحجب مرسلها» تقرأ كحكم على سياسة منصة، وليست منقولة عن سياسة منشورة. صارت: «وقد تُبلَّغ عنها المنصة ويُحجب مرسلها — وهذا تقدير من كتابة الأكاديمية، لا نقلًا عن سياسة منشورة». وحُدِّث نص الخيار الصحيح في السؤال الأول ليطابق.
-2. **D496**: كانت تقول إن 1688 «تحتاج حسابًا صينيًا وواجهة بالصينية» بلا مصدر. تحققت من الواجهة فقط: صفحة 1688 الرئيسية عنوانها «阿里1688首页» ووسمها `data-language="zh"` (قُرئت في 2026-12-08)، فأُبقيت حقيقة الواجهة مع تاريخ القراءة، وحُذف شرط «الحساب الصيني» لأنه لم يُتحقق منه. وأُضيف رابط الصفحة إلى مصادر الدرس، وعُدّل سطر التغطية ليقول إن هذا هو المصدر الخارجي الوحيد (لغة الواجهة).
+2. **D496**: كانت تقول إن 1688 «تحتاج حسابًا صينيًا وواجهة بالصينية» بلا مصدر. تحققت من الواجهة فقط: صفحة 1688 الرئيسية عنوانها «阿里1688首页» ووسمها `data-language=&quot;zh&quot;` (قُرئت في 2026-12-08)، فأُبقيت حقيقة الواجهة مع تاريخ القراءة، وحُذف شرط «الحساب الصيني» لأنه لم يُتحقق منه. وأُضيف رابط الصفحة إلى مصادر الدرس، وعُدّل سطر التغطية ليقول إن هذا هو المصدر الخارجي الوحيد (لغة الواجهة).
 
 **ما لم أجد فيه ما يستدعي تعديلًا، بعد قراءة:** D494 (الثلاثون محادثة مأخوذة من خطة المستخدم وموسومة كذلك)، D495 (العبارات الإنجليزية مادة الدرس نفسه، ولا ادعاء خارجي)، D497 (احتياطي 10% موسوم صراحة أنه من كتابة الأكاديمية لا قاعدة سوق)، D498 (يشير إلى D487 وD488 ولا يحمل رقمًا خارجيًا).
 
@@ -811,7 +809,7 @@ Counters at 2.46.575: 423 lessons، smoke 16,620 pass / 0 fail، validator clean
 ## 2.46.617 — دفعة 4: ثلاثة عشر درسًا من تقرير Muse على 2.46.616
 - **D05:** «20 صنفًا» بقت «24 صنفًا» في ملف الدرس، وأرقام المفتاح اتحسبت من جديد على كل الملف (قيمة مخزون 1,000,334 جنيه، وتكلفة تخزين 2% = 20,006.68)، وسطر «20 = أول 20 صفًا» اتشال.
 - **D29:** فيديو Pivot Tables (PV10) اتشال من بيانات اليوم، والرابط بقى صفحة Massey، والدرس depth=page بمصدره النصي.
-- **D32:** سؤال 4 المكرر (نوع "12") اتبدل بسؤال على إنشاء متغير عددي (`qty = 10` مقابل `qty = "10"` و`10 = qty` و`qty == 10`)، والمفتاح اتحدّث معاه.
+- **D32:** سؤال 4 المكرر (نوع &quot;12&quot;) اتبدل بسؤال على إنشاء متغير عددي (`qty = 10` مقابل `qty = &quot;10&quot;` و`10 = qty` و`qty == 10`)، والمفتاح اتحدّث معاه.
 - **D62:** فحص المفتاح: خمسة عناوين س1–س5 بنفس ترتيب أسئلة الصفحة و100 نقطة (5×20) — مطابق، ولا حاجة لتعديل.
 - **D108:** نص التمرين بقى يقول صريح إن الإنتاج بياخد يومين بعد وصول آخر مادة، فيحسب الطالب 11 مش 13 (الصفحة والملف).
 - **رابط NEBOSH الميت:** اتشال من 39 ملف درس و39 مدخل مصادر، واتحط بدله صفحة HSE العربية الرسمية (https://www.hse.gov.uk/languages/arabic.htm).
@@ -831,7 +829,7 @@ Counters at 2.46.575: 423 lessons، smoke 16,620 pass / 0 fail، validator clean
 
 ## 2.46.619 — إصلاح تجاوز أفقي في خيارات الاختبار
 - **العيب (ظهر في 2.46.617 وانتشر في 2.46.618):** لما خيارات الاختبار بقت تعزل المقاطع اللاتينية بـbdi، والنص لسه بيتحط مباشرة جوه `&lt;label&gt;` معروض `display:flex`، كل `&lt;bdi&gt;` بقى عنصر flex لوحده ومش بيتكسر، فمجموع عروض العناصر كبّر سطر الخيارات. على شاشة 390px في D259 (السؤال MC2) صندوق السؤال بقى 473px، والصفحة بقت بتتسحب أفقيًا 115px.
-- **الإصلاح:** نص الخيار اتغلف في `&lt;span class="optxt"&gt;`، وأُضيفت قاعدة `.qopts label &gt; span.optxt{flex:1 1 auto;min-width:0;overflow-wrap:break-word}`. صفر تغيير في نص أي خيار أو في الإجابة الصحيحة؛ التغيير في القالب والـCSS بس.
+- **الإصلاح:** نص الخيار اتغلف في `&lt;span class=&quot;optxt&quot;&gt;`، وأُضيفت قاعدة `.qopts label &gt; span.optxt{flex:1 1 auto;min-width:0;overflow-wrap:break-word}`. صفر تغيير في نص أي خيار أو في الإجابة الصحيحة؛ التغيير في القالب والـCSS بس.
 - **التحقق الآلي:** فحص كل الدروس الـ423 على 390×844: صفر تجاوز أفقي (D259 كان 505px قبل الإصلاح، وبقى 390px بعده).
 
 ## 2.46.620 — ملفات D463، معيار نجاح D126، ومدة D12 المقيسة
@@ -1793,7 +1791,7 @@ D224 (تقدير الساعات بافتراضات صريحة وهامش أما�
 
 **اللي اتغيّر (7 دروس، كل واحد لوحده — مفيش استبدال عام):**
 - **D73**: القديم `https://www.youtube.com/watch?v=Wci-fosiwhA` (الدالة SUMIFS لحساب المجموع وفقاً لعدة شروط - مايك) ← الجديد `https://www.youtube.com/watch?v=Pw54WUA609w` — «Excel Basics 19: SUMIFS, COUNTIFS, AVERAGEIFS, functions calculations with 1 or more Criteria» — excelisfun
-- **D82**: القديم `https://www.youtube.com/watch?v=U5TXpa0o29g` (تحليل البيانات | Power BI | شرح دالة SUM في DAX خط) ← الجديد `https://www.youtube.com/watch?v=NEpZFH3k0QE` — «Calculated Measure vs Calculated Column in Power BI | What's The Difference?» — Pragmatic Works
+- **D82**: القديم `https://www.youtube.com/watch?v=U5TXpa0o29g` (تحليل البيانات | Power BI | شرح دالة SUM في DAX خط) ← الجديد `https://www.youtube.com/watch?v=NEpZFH3k0QE` — «Calculated Measure vs Calculated Column in Power BI | What&#x27;s The Difference?» — Pragmatic Works
 - **D123**: القديم `https://www.youtube.com/watch?v=UZjhZWkoSvg` (scipy numpy matplotlib and pandas الدرس الاول: تحم) ← الجديد `https://www.youtube.com/watch?v=9JUAPgtkKpI` — «NumPy Crash Course - Complete Tutorial» — Patrick Loeber
 - **D127**: القديم `https://www.youtube.com/watch?v=W-KkSetqy2o` (Mathematical Modeling Of Mechanical Systems (Lectu) ← الجديد `https://www.youtube.com/watch?v=7OFvsicW_hI` — «Operations Research: Formulating Mathematical Models (A First Example)» — Prof. Dr. Kimms
 - **D128**: القديم `https://www.youtube.com/watch?v=BKQQ1OYsKJ4` (شرح طريقة السيمبلكس بالتفصيل simplex method) ← الجديد `https://www.youtube.com/watch?v=X9NVg2Ljm1w` — «Simplex Method in Operational Research | Solving Linear Programming Problems Step by Step | Beginners» — SITE Estudio
@@ -1926,7 +1924,7 @@ D224 (تقدير الساعات بافتراضات صريحة وهامش أما�
 **ليه:** فيديوهات مسار T23 (35) محتاجة استضافة، والتطبيق كان بيعرف يوتيوب بس. أي حل استضافة مجاني بيقدّم ملف MP4 مباشر كان هيتطلب فرع تاني في المشغّل، فاتعمل دلوقتي قبل أي قرار.
 
 **اللي اتغيّر في `app.js`:** دالة `isMediaFile` بتتعرّف على `.mp4/.webm/.m4v/.ogg` من الرابط، والكارت بقى:
-- **ملف MP4 متحقق:** عنوان الكارت «فيديو الدرس»، ومشغّل `&lt;video controls preload="metadata" playsinline&gt;` جوه الصفحة، وزر «فتح الفيديو» — بلا زر يوتيوب.
+- **ملف MP4 متحقق:** عنوان الكارت «فيديو الدرس»، ومشغّل `&lt;video controls preload=&quot;metadata&quot; playsinline&gt;` جوه الصفحة، وزر «فتح الفيديو» — بلا زر يوتيوب.
 - **ملف MP4 غير متحقق:** «فيديو — غير متحقق»، مفيش مشغّل ومفيش أي زر.
 - **يوتيوب:** زي ما هو بالحرف.
 - **بلا مصدر:** زي ما هو.
@@ -2376,4 +2374,20 @@ D224 (تقدير الساعات بافتراضات صريحة وهامش أما�
 **المولّد:** `_tools/review_packet.py` بقى يقرا المصادر من `coverage.sources` في نص الدرس + سطور المصادر في الـmd، ويشيل التكرار — عشان مصدر يتضاف في مكان يوصل للحزمة.
 
 **الحصيلة:** 513 درسًا، كلهم مراجَعين نصيًا، وصفر `pending`. المراجعة نصية لا مشاهدة.
+
+## 2.47.1 — تصحيح مسار وحدات القياس في D540 على الشاشة الحقيقية
+
+- **الأساس:** مبني على `c4f981b` (2.47.0) مباشرة، وخطة المذاكرة الجديدة (١٠ قواعد، `plan.js` md5 `524c945fab1463ad108eeea312ffb626`) هي اللي باقية — مفيش أي رجوع لنسخة الخطة القديمة.
+- **المسار الغلط اللي كان في النص:** «فعّل Units of Measure من Inventory &gt; Configuration &gt; Settings» و«من Inventory &gt; Configuration &gt; UoM Categories». الاتنين اتجرّبوا على نسخة Odoo 18.0-20261219 في المحاكاة: صفحة Settings في تطبيق Inventory **مفيهاش** المفتاح ده، ومكانه **Sales &gt; Settings &gt; Product Catalog**؛ وبعد التفعيل بقت القائمة في **Inventory &gt; Configuration &gt; Units of Measures &gt; UoM Categories**.
+- **التصحيح:** الجملة بقت بالمسارين الصح، و`segment` اتظبط معاهم. النص اتغيّر في `lesson-text/D540.js` (الشرح + نسخة التمرين) و`data.js` (segment) و`D540.md` و`D540_KEY.md`.
+- **إضافة من الشاشة:** حقل الوحدة جنب Sales Price في General Information قايمته المختصرة ٨ وحدات + Search More…، **و«كيس» مش فيها** (مفيش سكرول في القايمة؛ اتجرّب بعجلة الماوس) — بيتجاب من نافذة «Search: Unit of Measure» بس. النص بيقول ده صريح بدل ما يوهم إنها في القائمة.
+- **اللي ما اتغيّرش:** ولا رقم (٢٤ · ٢٨٨ · ١٢)، ولا خيار في اختبار، ولا إجابة صحيحة.
+- **حدود:** تصحيح نص على شاشة محاكاة حقيقية، مش مشاهدة فيديو. وD540 لسه بلا فيديو منشور.
+
+## 2.47.2 — صفحة السجل بتتولّد من نفس الملف اللي الموقع بيقوله
+
+- **العيب:** 2.47.1 نشر الـ`REVIEW_LEDGER.md` بقسم D540، بس **`REVIEW_LEDGER.html` ما اتولّدش**، فالصفحة اللي الزائر بيفتحها فضلت على نسخة 2.47.0. يعني السجل بيقول حاجة والموقع بيقول حاجة تانية.
+- **الإصلاح:** الـhtml اتولّد من الـmd بالجينيريتور (`_tools/_ledger_html.py`) بعد بناء 2.47.2، والنسخة اللي جواه بقت 2.47.2.
+- **بوابة 43 (جديدة، بتمنع البناء):** بعد التوليد، الـhtml لازم يحمل رقم نسخة البناء، ويحتوي **أحدث قسم** في الـmd، وميكونش أقدم من الـmd بالـmtime. لو أي شرط وقع، البناء يفشل ويطبع السبب. (اختبار المحتوى أقوى من الـmtime لأن mtime مش محفوظ في git.)
+- **اللي ما اتغيّرش:** نص الدروس، ولا رقم، ولا اختبار، ولا إجابة.
 </pre></body></html>
